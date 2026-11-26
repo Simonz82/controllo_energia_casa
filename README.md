@@ -70,7 +70,7 @@ I grafici (24 h · 7 gg · 30 gg · da … a) sono in [docs/grafici.md](docs/gra
 
 Il repository contiene **il mio package vero**, quello che uso a casa, ripulito solo dei dati privati: [`packages/controllo_energia_casa.yaml`](packages/controllo_energia_casa.yaml). Crea da solo tutti i contatori, i costi, gli interruttori, le notifiche e i menu delle barre, con gli stessi nomi che usa la card.
 
-1. Con HACS: clicca il pulsante per aprire il repository in HACS (oppure a mano: Repository personalizzati > URL > tipo Dashboard).
+1. Con HACS / Marketplace: clicca il pulsante per aprire il repository (da Home Assistant 2026.11 HACS e' il **Marketplace** integrato, in Impostazioni > Marketplace; a mano: Repository personalizzati > URL > tipo Dashboard).
 
    [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Simonz82&repository=controllo_energia_casa&category=plugin)
 
